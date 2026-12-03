@@ -1,0 +1,227 @@
+{
+  "project_title": "Abhishek & Kanika - Royal Rajasthani Wedding Invitation",
+  "theme": "dark_and_regal",
+  "archetype": "ARCHETYPE 5: LUXURY (Royal Rajputana & Mughal Opulence - Midnight Indigo, Ochre Sandstone, Terracotta, Brocade Emerald Teal, and Muted Champagne Gold)",
+  "emotional_tone": "Poetic, Regal, Intimate, Sacred, Majestic Scrollytelling",
+  "typography": {
+    "google_fonts_import": "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Rozha+One&display=swap",
+    "primary_headline_font": "Cinzel, serif",
+    "secondary_editorial_font": "Cormorant Garamond, serif",
+    "sanskrit_invocation_font": "Rozha One, serif",
+    "body_font": "Plus Jakarta Sans, sans-serif",
+    "hierarchy": {
+      "hero_title": "text-4xl sm:text-5xl lg:text-6xl font-normal font-['Cinzel'] tracking-[0.18em] uppercase",
+      "hero_subtitle": "text-lg sm:text-xl lg:text-2xl font-light font-['Cormorant_Garamond'] italic tracking-widest",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-semibold font-['Cinzel'] tracking-[0.15em] uppercase",
+      "section_tagline": "text-base sm:text-lg lg:text-xl font-normal font-['Cormorant_Garamond'] tracking-wide",
+      "sanskrit_mantra": "text-2xl sm:text-3xl lg:text-4xl font-['Rozha_One'] tracking-wide text-amber-200",
+      "body_text": "text-sm sm:text-base font-light font-['Plus_Jakarta_Sans'] leading-relaxed",
+      "card_title": "text-xl sm:text-2xl font-medium font-['Cinzel'] tracking-wider",
+      "label_overline": "text-xs uppercase tracking-[0.25em] font-medium font-['Cinzel']"
+    }
+  },
+  "colors": {
+    "palette": {
+      "midnight_sky": "#070c18",
+      "royal_indigo_deep": "#0b152d",
+      "sandstone_ochre_gold": "#d4af37",
+      "sandstone_warm": "#c99a63",
+      "sandstone_cream": "#f8f3e6",
+      "terracotta": "#b85d38",
+      "pool_turquoise": "#1ba8a0",
+      "emerald_brocade_bg": "#0a2624",
+      "emerald_brocade_card": "#081d1b",
+      "warm_amber_glow": "#f59e0b",
+      "lantern_orange_gold": "#ff8c38",
+      "border_gold_subtle": "rgba(212, 175, 55, 0.28)",
+      "border_gold_glow": "rgba(245, 158, 11, 0.45)",
+      "text_soft_cream": "#faf5eb",
+      "text_parchment_muted": "#d8ccb8"
+    },
+    "gradients": {
+      "midnight_radial": "radial-gradient(ellipse at 50% 20%, #15274d 0%, #080f21 55%, #040813 100%)",
+      "sandstone_linear": "linear-gradient(180deg, #1f1a16 0%, #2f231b 40%, #1c1511 100%)",
+      "courtyard_gradient": "linear-gradient(180deg, #101a1c 0%, #0d1e21 50%, #081517 100%)",
+      "brocade_pattern_teal": "linear-gradient(135deg, rgba(10,38,36,0.95) 0%, rgba(5,24,23,0.98) 100%)",
+      "gold_text_shimmer": "linear-gradient(90deg, #fdf8eb 0%, #e2c079 50%, #fdf8eb 100%)"
+    }
+  },
+  "sections_breakdown": [
+    {
+      "section_id": "hero_lantern_sky",
+      "title": "Midnight Celestial Sky & Floating Lanterns",
+      "data_testid": "hero-section",
+      "description": "Deep midnight/royal blue textured sky with an interactive HTML5 Canvas simulating warm orange-gold glowing sky lanterns rising at varied depths, parallax twinkling stars, and masked line-by-line reveal of the couple's royal title 'ABHISHEK WEDS KANIKA' in soft cream with gold accents.",
+      "components": [
+        "Interactive canvas particle system with 40-50 lanterns rising slowly with radial glow and soft swaying physics",
+        "Celestial moon or royal arch motif halo",
+        "Hero Title container with framer-motion masked reveal (staggered letters/lines)",
+        "Editorial date & royal wedding decree eyebrow: 'WITH THE BLESSINGS OF OUR FAMILIES'",
+        "Scroll-down ornamental indicator with animated mouse/chevron and Hindi shubh symbol"
+      ]
+    },
+    {
+      "section_id": "palace_facade_scroll_reveal",
+      "title": "Warm Sandstone & Ochre Rajasthani Palace Facade",
+      "data_testid": "palace-facade-section",
+      "description": "Scroll scrubbing reveal of architectural Rajasthani palace facade: sculpted chhatri dome crowns, ornate jali latticework screens, carved scalloped cusped arches framing the illustrated royal couple in traditional sherwani and lehenga attire.",
+      "components": [
+        "High-fidelity vector SVG / CSS cusped arch (Jharokha / Mehraab) frame",
+        "Delicate Jali geometric pattern overlay with low opacity backdrop",
+        "Framed portrait card of the royal couple with warm gold illumination",
+        "Textured sandstone stone texture and Rajput architectural elements",
+        "Interactive 'Story of Us' narrative excerpt in Cormorant Garamond italic"
+      ]
+    },
+    {
+      "section_id": "palace_courtyard_fountain",
+      "title": "Palace Courtyard & Tiered Terracotta Fountain",
+      "data_testid": "courtyard-section",
+      "description": "Serene royal courtyard (Baradari) with tiered terracotta water fountain set in shimmering turquoise tiled pool, floating marigold flower petals, and drifting foreground/midground lanterns that respond to scroll scrubbing.",
+      "components": [
+        "Interactive animated tiered terracotta fountain with ripple effects and water sparkle",
+        "Turquoise pool basin with floating genda phool (marigold) and rose petals",
+        "Foreground and midground floating lanterns creating intense optical 3D depth",
+        "Royal courtyard quote & royal venue introduction: 'The Amber Pavilion, Jaipur'"
+      ]
+    },
+    {
+      "section_id": "ganesha_sanskrit_invocation",
+      "title": "Sacred Sanskrit Invocation & Divine Ganesha Blessing",
+      "data_testid": "ganesha-invocation-section",
+      "description": "Sacred pause featuring 'ॐ श्री गणेशाय नमः' in illuminated gold Sanskrit typography, majestic white and gold line-art Lord Ganesha iconography, and holy blessing shlokas in cream Cormorant Garamond serif with delicate Diya flame flickers.",
+      "components": [
+        "Custom SVG white & gold line-art Lord Ganesha with glowing trishul/modak accents",
+        "Illuminated 'ॐ श्री गणेशाय नमः' with gold shimmer sweep",
+        "Vedic blessing shlokas with Hindi & English translation",
+        "Pair of twin brass Diyas with animated warm flame glows",
+        "Sacred kalash & coconut motifs"
+      ]
+    },
+    {
+      "section_id": "editorial_ribbon_marquee",
+      "title": "Slow Editorial Ribbon Marquee",
+      "data_testid": "editorial-marquee",
+      "description": "A slow, organic editorial ribbon drifting horizontally with low contrast, delicate serif font: 'A CELEBRATION OF LOVE • JAIPUR PALACE • ROYAL NUPTIALS • SHREE GANESHAYA NAMAH • SANGEET • MEHENDI • PHERAS • ROYALLY YOURS'",
+      "components": [
+        "Infinite smooth sliding editorial ribbon",
+        "Pale gold/warm sage text over midnight charcoal background",
+        "Separated by auspicious symbols (lotus, starburst, om)"
+      ]
+    },
+    {
+      "section_id": "events_mehendi_invite",
+      "title": "Teal/Emerald Brocade Damask & Mehendi Event Card",
+      "data_testid": "events-invite-section",
+      "description": "Rich teal/emerald green brocade damask textured section featuring 'THE CELEBRATIONS' typography and the highlight Mehendi ceremony card with arched golden-ochre illustration, cream/peach blossom accents, henna motif borders, time/date, dress code, and 'See the route' underlined interactive link opening a venue map modal/drawer.",
+      "components": [
+        "Rich Damask / Brocade geometric repeating CSS background texture in emerald & teal",
+        "Arched golden-ochre Mehendi card with peach blossoms & floral vines",
+        "Full wedding itinerary tabs or accordion (Mehendi & Haldi, Sangeet Night, Royal Pheras, Grand Reception)",
+        "Interactive 'See the route' link with direct Google Maps Jaipur coordinates & modal preview",
+        "Add to Google Calendar button + RSVP action trigger modal",
+        "Formal invitee family decree cards"
+      ]
+    },
+    {
+      "section_id": "rsvp_and_wishes_dialog",
+      "title": "Royal RSVP & Blessings Guestbook",
+      "data_testid": "rsvp-section",
+      "description": "An elegant, interactive RSVP drawer/dialog where guests can confirm attendance, dietary preferences, and leave a handwritten digital blessing note for Abhishek & Kanika.",
+      "components": [
+        "Interactive RSVP Form (Name, Attendance, Guest count, Note of Blessing)",
+        "Interactive Guestbook preview showing heartwarming blessings",
+        "Shadcn Dialog or Sheet with custom emerald & gold styling"
+      ]
+    }
+  ],
+  "persistent_elements": {
+    "floating_audio_button": {
+      "data_testid": "audio-player-button",
+      "position": "fixed bottom-6 right-6 z-50",
+      "visual": "Circular orange-red / vermilion (#e04826) button with glowing gold pulse ring, traditional Shehnai / Sitar instrumental audio toggle, animated sound equalizer bars, tooltip saying 'Wedding Sangeet Music'",
+      "functionality": "Plays/pauses ambient royal Indian wedding instrumental (Shehnai/Flute/Sitar Raag) with smooth fade-in using Web Audio API synthesized raga melody or royalty-free audio loop"
+    },
+    "header_nav": {
+      "data_testid": "main-navbar",
+      "position": "fixed top-0 left-0 right-0 z-40",
+      "style": "backdrop-blur-xl bg-slate-950/70 border-b border-amber-500/20 px-6 py-4 flex items-center justify-between",
+      "links": [
+        {"name": "Invocation", "href": "#ganesha-section"},
+        {"name": "Our Story", "href": "#palace-facade-section"},
+        {"name": "Courtyard", "href": "#courtyard-section"},
+        {"name": "Celebrations", "href": "#events-invite-section"}
+      ],
+      "cta": {
+        "text": "RSVP Now",
+        "data_testid": "nav-rsvp-btn"
+      }
+    }
+  },
+  "image_urls": {
+    "palace_architecture": [
+      {
+        "url": "https://images.unsplash.com/photo-1721572321878-46fbef2e4bbd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwzfHxyYWphc3RoYW4lMjBwYWxhY2V8ZW58MHx8fHwxNzk2MzAyMDQ3fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Intricately painted ornate Rajasthani peacock archway and royal palace doorway in Jaipur",
+        "use_case": "Palace facade archway background or ornamental frame backdrop"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1642006139624-6313327f92f1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHw0fHxyYWphc3RoYW4lMjBwYWxhY2V8ZW58MHx8fHwxNzk2MzAyMDQ3fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Richly frescoed palace ceiling and sandstone arches of Jaipur fort",
+        "use_case": "Facade architecture backdrop and gallery preview"
+      },
+      {
+        "url": "https://images.pexels.com/photos/33779661/pexels-photo-33779661.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Historic Rajasthani palace chhatri domes, carved balconies and jali screens in warm ochre stone",
+        "use_case": "Palace facade chhatri dome layer and architectural reveal"
+      }
+    ],
+    "courtyard_and_fountain": [
+      {
+        "url": "https://images.unsplash.com/photo-1758810376673-8d18b2e0837b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjBwYWxhY2UlMjBjb3VydHlhcmQlMjBmb3VudGFpbnxlbnwwfHx8fDE3OTYzMDIwNTF8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Pillared sunlit royal courtyard with elegant arches and marble walkways",
+        "use_case": "Courtyard section layered ambiance"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1749305920514-ef470996a88b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHw0fHxpbmRpYW4lMjBwYWxhY2UlMjBjb3VydHlhcmQlMjBmb3VudGFpbnxlbnwwfHx8fDE3OTYzMDIwNTF8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Luxurious palace water pavilion reflecting grand domes across tranquil turquoise water basin",
+        "use_case": "Courtyard pool reflection background"
+      }
+    ],
+    "couple_and_ceremony": [
+      {
+        "url": "https://images.unsplash.com/photo-1735052712464-9d24b69be5f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjB3ZWRkaW5nJTIwcm95YWx8ZW58MHx8fHwxNzk2MzAyMDQ3fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Royal Indian wedding couple in crimson red and ivory gold sherwani and embroidered lehenga",
+        "use_case": "Palace arch framing portrait of Abhishek & Kanika"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1587271407850-8d438ca9fdf2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHw0fHxpbmRpYW4lMjBwYWxhY2VsZW58MHx8fHwxNzk2MzAyMDQ3fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Royal wedding canopy mandap with suspended florals and golden chandelier illumination",
+        "use_case": "Event itinerary card and grand reception showcase"
+      }
+    ]
+  },
+  "interactive_features": [
+    "HTML5 Canvas Sky Lanterns Simulation with mouse/touch wind sway and rising parallax physics",
+    "Framer Motion scroll scrubbing effects (scrollYProgress) controlling palace gate zoom & reveal",
+    "Sanskrit Mantra gold foil shimmer with interactive blessing counter / Aarti Diya interaction",
+    "Mehendi event card with interactive 'See the route' popup modal displaying interactive Map & directions",
+    "Wedding Events Tabbed Switcher: Mehendi, Sangeet, Haldi, Varmala & Pheras, Reception",
+    "Audio player generating authentic warm Shehnai & Tanpura harmonics with Web Audio API synthesis + option to play custom track",
+    "Interactive RSVP Drawer with guest attendance confirmation, dietary tags, and live blessings wall"
+  ],
+  "accessibility_and_contrast": {
+    "text_contrast": "All text overlays on deep midnight indigo, emerald brocade, or sandstone maintain APCA / WCAG AA 4.5:1 ratio minimum.",
+    "subtitles": "Parchment cream (#faf5eb) against deep navy (#080f21) yields > 12:1 contrast ratio.",
+    "interactive_states": "Hover and focus states have explicit background + text contrast and gold glowing outlines.",
+    "reduced_motion": "All canvas animations and scroll transforms gracefully fallback to smooth static layouts if prefers-reduced-motion is active."
+  },
+  "instructions_to_main_agent": [
+    "Install 'lenis' if needed or implement smooth momentum scrolling via Lenis React wrapper/hook.",
+    "Do NOT use generic Vercel/SaaS templates. Keep the design rooted in Royal Rajputana heritage, cinematic scale, and artisanal typography.",
+    "Ensure Cormorant Garamond and Cinzel are imported in public/index.html or src/index.css.",
+    "The 5 core sections must flow seamlessly with rich layered transitions, avoiding abrupt hard horizontal lines.",
+    "Ensure EVERY interactive component has a data-testid attribute as required.",
+    "All files created should be .js / .jsx, consistent with the existing project configuration."
+  ]
+}

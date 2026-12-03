@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --midnight: #0a0f2e;
+    --midnight-2: #131b4d;
+    --cream: #f6ead2;
+    --cream-dim: #e9d9b8;
+    --gold: #d9a441;
+    --gold-soft: #e8c07a;
+    --ember: #e2542a;
+    --sandstone: #c9803f;
+    --teal-deep: #06332f;
+    --teal: #0f5c55;
+}
+
+html {
+    scroll-behavior: auto;
+}
+
+body {
+    margin: 0;
+    background: var(--midnight);
+    color: var(--cream);
+    font-family: "Cormorant Garamond", Georgia, serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+}
+
+.font-cinzel {
+    font-family: "Cinzel", serif;
+}
+.font-cormorant {
+    font-family: "Cormorant Garamond", Georgia, serif;
+}
+.font-tiro {
+    font-family: "Tiro Devanagari Hindi", serif;
+}
+
+::selection {
+    background: rgba(217, 164, 65, 0.85);
+    color: #1a1206;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #0a0f2e;
+}
+::-webkit-scrollbar-thumb {
+    background: #3a2f1c;
+    border-radius: 4px;
+}
+
+/* film grain overlay */
+.grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.09;
+    mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* slow editorial marquee */
+.marquee-track {
+    display: inline-flex;
+    white-space: nowrap;
+    animation: marquee 36s linear infinite;
+    will-change: transform;
+}
+@keyframes marquee {
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes spin-slow {
+    to {
+        transform: rotate(360deg);
+    }
+}
+.spin-slow {
+    animation: spin-slow 70s linear infinite;
+}
+
+@keyframes hint-pulse {
+    0%,
+    100% {
+        transform: scaleY(0.2);
+        opacity: 0.4;
+    }
+    50% {
+        transform: scaleY(1);
+        opacity: 1;
+    }
+}
+.hint-line {
+    transform-origin: top;
+    animation: hint-pulse 2.2s ease-in-out infinite;
+}
